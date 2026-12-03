@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/owfiltersearch",
+    "description": "eZ Publish solution",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/OwFilterSearch",
+    "authors": [
+        {
+            "name": "Open-Wide",
+            "homepage": "https://github.com/Open-Wide",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/OwFilterSearch/issues",
+        "source": "https://github.com/se7enxweb/OwFilterSearch"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "OwFilterSearch",
+        "exponential-extension-name": "OwFilterSearch",
+        "ezpublish-legacy-extension-name": "OwFilterSearch"
+    }
+}
